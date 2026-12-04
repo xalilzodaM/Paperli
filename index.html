@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAPERLY — Магазин канцелярии</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container navbar">
+        <a href="#" class="logo" onclick="showPage('home')">
+            PAPER<span>LY.</span>
+        </a>
+
+        <nav>
+            <button onclick="showPage('home')">Главная</button>
+            <button onclick="showPage('catalog')">Каталог</button>
+            <button onclick="showPage('cart')">
+                Корзина <span id="cart-count">0</span>
+            </button>
+            <button onclick="showPage('account')">Мой кабинет</button>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+
+    <!-- ГЛАВНАЯ -->
+    <section id="home" class="page active">
+        <div class="hero">
+            <div>
+                <span class="tag">ВСЁ ДЛЯ УЧЁБЫ И РАБОТЫ</span>
+                <h1>Твоя идея.<br>Наши инструменты.</h1>
+                <p>Стильная канцелярия для учёбы,
+                   творчества и продуктивной работы.</p>
+                <button class="primary-btn"
+                    onclick="showPage('catalog')">
+                    Смотреть каталог →
+                </button>
+            </div>
+            <div class="hero-icon">✏️</div>
+        </div>
+
+        <div class="section-heading">
+            <h2>Популярные товары</h2>
+            <button class="text-btn"
+                onclick="showPage('catalog')">
+                Все товары →
+            </button>
+        </div>
+
+        <div id="featured-products" class="product-grid"></div>
+    </section>
+
+    <!-- КАТАЛОГ -->
+    <section id="catalog" class="page">
+        <div class="section-heading">
+            <div>
+                <span class="tag">НАШ АССОРТИМЕНТ</span>
+                <h1>Каталог товаров</h1>
+            </div>
+        </div>
+
+        <input
+            type="text"
+            id="search"
+            class="search-input"
+            placeholder="Поиск товаров..."
+        >
+
+        <div id="categories" class="categories"></div>
+
+        <div id="catalog-products" class="product-grid"></div>
+    </section>
+
+    <!-- КОРЗИНА -->
+    <section id="cart" class="page">
+        <h1>Моя корзина</h1>
+        <div id="cart-items"></div>
+        <div id="cart-total"></div>
+    </section>
+
+    <!-- ЛИЧНЫЙ КАБИНЕТ -->
+    <section id="account" class="page">
+        <div id="account-content"></div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <h2>PAPERLY.</h2>
+        <p>Всё необходимое для твоих идей.</p>
+        <p>© 2026 PAPERLY. Все права защищены.</p>
+    </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+<script src="js/account.js"></script>
+
+</body>
+</html>
